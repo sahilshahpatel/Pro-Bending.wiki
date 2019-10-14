@@ -4,7 +4,7 @@
 - [Home](https://github.com/sahilshahpatel/Pro-Bending/wiki/Gameplay-Guide)
 # Game Design
 - [Home](https://github.com/sahilshahpatel/Pro-Bending/wiki/Game-Design)
-- Combat
+- *Combat*
      - [Earthbending](https://github.com/sahilshahpatel/Pro-Bending/wiki/Earthbending)
      - [Firebending](https://github.com/sahilshahpatel/Pro-Bending/wiki/Firebending)
      - [Waterbending](https://github.com/sahilshahpatel/Pro-Bending/wiki/Waterbending)
