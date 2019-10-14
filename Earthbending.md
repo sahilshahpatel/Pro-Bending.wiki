@@ -25,3 +25,6 @@ When a punch transitions from maximum velocity to follow-through, the disk is re
 ![Frisbee force diagram](http://www.sciencebuddies.org/Files/2265/5/Aero_img016.gif)
 
 The drag and gravity forces are predetermined by the physics engine of Unity. This leaves us with lift magnitude, lift direction, and initial velocity as our levers of control. Lift direction will be determined by the tilt of the disk, and we have already mentioned how the initial velocity will be set. So, ultimately, our only modifiable variable is the lift magnitude. It will likely be best to set this to a constant, all though it could be a function of some property of the punch itself.
+
+# Bending States
+To keep track of these different interactions, Earth Disks will have a `DiskState` enum attached to them with a value of either `None` (default), `Controlled`, or `Flying`.
