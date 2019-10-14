@@ -1,0 +1,7 @@
+In universe canon, athletes are physically pushed back by the force of oncoming attacks. Due to the constraints of VR, this can't be simulated directly. Currently there are two possibilities for the simulation of taking damage.
+
+# Knockback
+To keep the game as realistic as possible, one possible method of taking damage is inflicted in-game knockback. To prevent motion sickness, the player's screen would have to be blacked out/blocked by particle effects as they are moved back a small amount. This does present one problem in that VR players can move forward and backward an arbitrary amount -- it completely depends on their own setup. I currently have no good ideas on how to solve that problem, and for that reason prefer the second method of taking damage.
+
+# Stamina
+Instead of incremental knockback, the stamina system would be similar to traditional HP systems. Attacks take away different amounts of stamina from a players stamina bar. When stamina goes to 0, a player's screen is blacked out as they are moved back a zone and their stamina bar is reset to full. To prevent player's with huge play spaces from having a large advantage, we simply add [penalties similar to canon rules](https://avatar.fandom.com/wiki/Pro-bending#Penalties). If a player steps over one of the grates that divide zones (see [Stadium](https://github.com/sahilshahpatel/Pro-Bending/wiki/Stadium)) they are sent back a zone.
