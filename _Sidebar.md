@@ -5,3 +5,4 @@
 # Game Design
 - [Home](https://github.com/sahilshahpatel/Pro-Bending/wiki/Game-Design)
 - [Scoring](https://github.com/sahilshahpatel/Pro-Bending/wiki/scoring)
+- [Stadium](https://github.com/sahilshahpatel/Pro-Bending/wiki/Stadium)
