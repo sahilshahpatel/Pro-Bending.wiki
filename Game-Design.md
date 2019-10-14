@@ -1,4 +1,4 @@
-This is the home page for all design documents. Note that _no rules are not set in stone. However, these pages do reflect the current working idea for the game._
+This is the home page for all design documents. Note that _no rules are set in stone_. However, these pages do reflect the current working idea for the game.
 
 This page details the concept of the game as well as the minimum viable product. To read details about specific design decision, see the sidebar.
 
