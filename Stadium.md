@@ -1,0 +1,1 @@
+TODO: A description of the stadium, its zones, and the location of resources for benders.
