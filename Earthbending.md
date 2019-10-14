@@ -14,6 +14,7 @@ To begin bending a disk with a certain hand, an Earthbender must point to the di
 Once attached, the disk's rotation is set based on the player's hand rotation so that if the player's palm is facing down and is parallel to the plane of the ground, the disk is right-side-up and also parallel to the plane of the ground.
 
 ## Position
-The disk's position radius is manipulated proportionally to the distance from the player's shoulder to their hand according to the formula: ![equation](http://latex.codecogs.com/svg.latex?k%2A%5Cfrac%7BR_s%2Ch%7D%7BR_0s%2Ch%7D) where ![k](http://latex.codecogs.com/svg.latex?k) is a tuneable proportionality constant, ![R_s,h](http://latex.codecogs.com/svg.latex?R_s%2Ch) is the current distance from shoulder to hand and ![R_0s,h](http://latex.codecogs.com/svg.latex?R_0s%2Ch) is the original distance from shoulder to hand (saved when the player first begins bending a disk).
+The disk's position radius is manipulated proportionally to the distance from the player's shoulder to their hand according to the formula: 
+![equation](http://latex.codecogs.com/svg.latex?k%2A%5Cfrac%7BR_%7Bs%2Ch%7D%7D%7BR_%7B0s%2Ch%7D%7D) where ![k](http://latex.codecogs.com/svg.latex?k) is a tuneable proportionality constant, ![R_s,h](http://latex.codecogs.com/svg.latex?R_%7Ds%2Ch%7D) is the current distance from shoulder to hand and ![R_0s,h](http://latex.codecogs.com/svg.latex?R_%7D0s%2Ch%7D) is the original distance from shoulder to hand (saved when the player first begins bending a disk).
 
 TODO: Finish this
