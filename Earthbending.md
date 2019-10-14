@@ -1,7 +1,7 @@
 This page explains the mechanics that govern Earthbending in the game.
 
 # Game Constraints
-Earthbenders can only bend/manipulate Earth Disk objects in the game. These Earth Disks are located in silos along the border of zones. See the [Stadium page](https://github.com/sahilshahpatel/Pro-Bending/wiki/Stadium) for more information.
+Earthbenders can only bend/manipulate Earth Disk objects in the game. These Earth Disks are located in silos along the border of zones. See the [stadium page](https://github.com/sahilshahpatel/Pro-Bending/wiki/Stadium) for more information.
 
 # Rules of Manipulation
 _These rules are not set in stone. However, they do reflect the current working idea for the game._
