@@ -17,7 +17,7 @@ Once controlled, the disk's rotation is set based on the player's hand rotation 
 
 ## Position
 The disk's position is manipulated proportionally to the distance from the player's shoulder to their hand according to the formula: 
-![equation](http://latex.codecogs.com/svg.latex?k%2A%5Cfrac%7BR_%7Bs%2Ch%7D%7D%7BR_%7B0s%2Ch%7D%7D) where ![k](http://latex.codecogs.com/svg.latex?k) is a tuneable proportionality constant, ![R_s,h](http://latex.codecogs.com/svg.latex?R_%7Bs%2Ch%7D) is the current vector from shoulder to hand and ![R_0s,h](http://latex.codecogs.com/svg.latex?R_%7B0s%2Ch%7D) is the original vector from shoulder to hand (saved when the player first begins bending a disk).
+![equation](http://latex.codecogs.com/svg.latex?%5Cfrac%7Bk%7D%7B%7CR_%7B0s%2Ch%7D%7C%7D%2AR_%7Bs%2Ch%7D) where ![k](http://latex.codecogs.com/svg.latex?k) is a tuneable proportionality constant, ![R_s,h](http://latex.codecogs.com/svg.latex?R_%7Bs%2Ch%7D) is the current vector from shoulder to hand and ![R_0s,h](http://latex.codecogs.com/svg.latex?R_%7B0s%2Ch%7D) is the original vector from shoulder to hand (saved when the player first begins bending a disk).
 
 This ensures that the disk is always co-linear with the player's shoulder and hand, and that it's distance from the player's hand depends on how far the player's arm is extended.
 
