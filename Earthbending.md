@@ -7,7 +7,7 @@ Earthbenders can only bend/manipulate Earth Disk objects in the game. These Eart
 To go into the controlling state and begin bending a disk with a certain hand, an Earthbender must point to the disk and press the grip button. From here on out, pointing to an Earth Disk means that the ray from the player's shoulder to hand would intersect with the Earth Disk.
 
 # Disk States
-To keep track of the following interactions, Earth Disks will have a `DiskState` enum attached to them with a value of either `None` (default), `Controlled`, or `Flying`.
+To keep track of the following interactions, Earth Disks will have a `DiskState` enum attached to them with a value of either `INACTIVE` (default), `CONTROLLED`, or `FLYING`.
 
 # Rules of Manipulation
 Earthbenders can manipulate one Earth Disk per hand. Each Earth Disk is controlled based on the player's hand position, shoulder position, and hand rotation.
