@@ -6,7 +6,7 @@ This page details the concept of the game as well as the minimum viable product.
 [Pro Bending](https://avatar.fandom.com/wiki/Pro-bending) is a sport or competition from the Legend of Korra TV Series. In it's final form, the game will be an online 3 vs. 3 competitive game modeled very closely after the show where each player has control of one element (out of fire, water, and earth) and fights to knock their opponents off the stage.
 
 # Minimum Viable Product
-The minimum viable product of this project will function like a tutorial/sandbox mode for the final game might. It will consist of a single player on one side of the stadium facing a stationary sandbag and/or moving targets. The player will only be able to Earthbend and can attack the sandbag/targets indefinitely. This MVP removes the need for many more complex functions in the project (hence minimum).
+The minimum viable product of this project will function like a tutorial/sandbox mode for the final game might. It will consist of a single player on one side of the stadium facing a stationary target dummy and/or moving targets. The player will only be able to Earthbend and can attack the sandbag/targets indefinitely. This MVP removes the need for many more complex functions in the project (hence minimum).
 
 # Secondary Viable Product
 Once the MVP has been accomplished, the next goal would be to add the rules for [taking damage](https://github.com/sahilshahpatel/Pro-Bending/wiki/Taking-Damage), zones, and winning. The player would have Earth Disks thrown at them at random intervals and from random directions to simulate an opponent, and the game would continue until the player loses by being pushed off the edge of the stadium.
